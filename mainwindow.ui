@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+<class>MainWindow</class>
+<widget class="QMainWindow" name="MainWindow">
+<property name="geometry"><rect><x>0</x><y>0</y><width>800</width><height>600</height></rect></property>
+<property name="windowTitle"><string>Лабораторная работа 8</string></property>
+<widget class="QWidget" name="centralwidget"><layout class="QVBoxLayout" name="verticalLayout">
+<item><widget class="QLabel" name="label0"><property name="text"><string>Сотрудники: Фамилия Имя Отчество Должность Год Зарплата</string></property></widget></item>
+<item><widget class="QPlainTextEdit" name="textWorkers"></widget></item>
+<item><widget class="QLabel" name="label1"><property name="text"><string>Фамилия для удаления</string></property></widget></item>
+<item><widget class="QLineEdit" name="lineEditSurname"></widget></item>
+<item><widget class="QLabel" name="label2"><property name="text"><string>Добавить в конец (K строк в том же формате)</string></property></widget></item>
+<item><widget class="QPlainTextEdit" name="textAdd"></widget></item>
+<item><widget class="QPushButton" name="pushButton"><property name="text"><string>Выполнить</string></property></widget></item>
+<item><widget class="QPlainTextEdit" name="textOutput"><property name="readOnly"><bool>true</bool></property></widget></item>
+</layout></widget>
+</widget>
+<resources/>
+<connections/>
+</ui>
